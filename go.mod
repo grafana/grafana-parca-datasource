@@ -1,6 +1,6 @@
 module github.com/grafana/grafana-parca-datasource
 
-go 1.27.3
+go 1.27.5
 
 require (
 	buf.build/gen/go/parca-dev/parca/connectrpc/go v1.21.0-20261023091517-a64d6177eb51.1
